@@ -1,0 +1,17 @@
+image: gcc
+
+build:
+  stage: build
+  script:
+    - cd SAP-Report-Source-Decompressor
+    - make
+  artifacts:
+    paths:
+      - SAP-Report-Source-Decompressor/sap-reposrc-decompressor
+    expire_in: 1 week
+
+test:
+  stage: test
+  script:
+    - cd SAP-Report-Source-Decompressor
+    - make test
