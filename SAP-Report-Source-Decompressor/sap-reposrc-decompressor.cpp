@@ -14,14 +14,6 @@
 //--------------------------------------------------------------------------------------------------
 // To extract the compressed source code from SAP, use the included report "ZS_REPOSRC_DOWNLOAD".
 //--------------------------------------------------------------------------------------------------
-// Changes:
-//   2012-06-23 - 1.0.0 - Initial version
-//   2012-06-24 - 1.0.1 - Revert modifications to MaxDB library
-//   2015-01-05 - 1.1.0 - Major UTF-16 enhancement by Uwe Lindemann
-//   2015-07-24 - 1.1.1 - Add option for non-Unicode SAP systems by Bastian Preißler
-//   2017-02-09 - 1.1.2 - Tune output buffer factor; various minor adjustments
-//   2018-06-06 - 1.2.0 - Move from GitHub to GitLab
-//--------------------------------------------------------------------------------------------------
 
 #define VERSION "1.2.0"
 
