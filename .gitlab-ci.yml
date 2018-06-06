@@ -15,3 +15,12 @@ test:
   script:
     - cd SAP-Report-Source-Decompressor
     - make test
+
+cppcheck:
+  stage: test
+  before_script:
+    - apt-get -qq update
+    - apt-get -y install cppcheck >/dev/null
+  script:
+    - cd SAP-Report-Source-Decompressor
+    - cppcheck --enable=all --error-exitcode=1 -i lib/ .
