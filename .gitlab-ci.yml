@@ -2,6 +2,8 @@ image: gcc
 
 build:
   stage: build
+  before_script:
+    - . /etc/os-release; echo $PRETTY_NAME; uname -srm; echo "gcc $GCC_VERSION"
   script:
     - cd SAP-Report-Source-Decompressor
     - make
