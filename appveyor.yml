@@ -8,10 +8,10 @@ before_build:
 
 build_script:
   - cd SAP-Report-Source-Decompressor
-  - MSBuild.exe /l:"C:\Program Files\AppVeyor\BuildAgent\Appveyor.MSBuildLogger.dll" /v:d
+  - MSBuild.exe /l:"C:\Program Files\AppVeyor\BuildAgent\Appveyor.MSBuildLogger.dll" /v:n
 
 test_script:
-  - MSBuild.exe /t:Test /l:"C:\Program Files\AppVeyor\BuildAgent\Appveyor.MSBuildLogger.dll" /v:d
+  - MSBuild.exe /t:Test /l:"C:\Program Files\AppVeyor\BuildAgent\Appveyor.MSBuildLogger.dll" /v:n
 
 notifications:
   - provider: Email
